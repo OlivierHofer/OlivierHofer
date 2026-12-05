@@ -32,6 +32,12 @@ The tools my teams use every day are applications I design, build, and operate w
 
 The Scanner, Partner Portal, Dive Center Portal, and Service Station share one login and database, and sync with Lightspeed Retail. All five applications are live and require a login. Their source code stays private because they handle real customer and business data.
 
+## Open source
+
+| Project | What it does | Link | Status |
+| --- | --- | --- | --- |
+| Epson Printer Reset | macOS utility to read and reset waste ink pad counters on Epson EcoTank printers over USB. | [github.com/OlivierHofer/epson-printer-reset](https://github.com/OlivierHofer/epson-printer-reset) | Open source · MIT · Python/libusb |
+
 ## Websites
 
 | Site | What it is | Link | Status |
